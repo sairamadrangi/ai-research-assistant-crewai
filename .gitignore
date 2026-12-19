@@ -1,0 +1,17 @@
+# Secrets - NEVER commit these
+.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# CrewAI local storage
+.crewai/
+db/

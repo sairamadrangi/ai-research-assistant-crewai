@@ -1,0 +1,7 @@
+# Requires Python 3.10 - 3.13
+# pip resolves mutually compatible versions of CrewAI and its tools.
+crewai[tools]
+streamlit
+reportlab
+python-dotenv
+requests
